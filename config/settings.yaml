@@ -1,0 +1,30 @@
+# ─────────────────────────────────────────────
+# Agent Foundry — Runtime Settings
+# ─────────────────────────────────────────────
+
+app:
+  name: agent-foundry
+  version: 0.1.0
+  outputs_dir: outputs
+
+interview:
+  # Maximum number of back-and-forth turns before forcing completion
+  max_turns: 12
+  # Minimum number of turns before the agent may decide to finish
+  min_turns: 2
+
+research:
+  # Maximum search queries per research agent
+  max_queries: 6
+  # Maximum results to process per query
+  max_results_per_query: 5
+
+planning:
+  # Number of retries if WorkOrder structured output fails validation
+  max_validation_retries: 3
+
+checkpointer:
+  # sqlite | memory
+  # Use sqlite for persistent sessions across CLI restarts
+  backend: memory
+  db_path: outputs/.checkpoints.db

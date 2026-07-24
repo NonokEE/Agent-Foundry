@@ -1,0 +1,62 @@
+# ─────────────────────────────────────────────────────────────────
+# Agent Foundry — Model Profiles
+#
+# Each key maps to an agent role in the Requirements Intelligence
+# pipeline. Switch providers and models here without touching code.
+#
+# Supported providers: openai | anthropic | ollama | together
+# ─────────────────────────────────────────────────────────────────
+
+# Default profile — used when MODEL_PROFILE env var is not set
+default:
+  interview:
+    provider: openai
+    model: gpt-4o
+    temperature: 0.4
+    max_tokens: 4096
+  research:
+    provider: openai
+    model: gpt-4o-mini
+    temperature: 0.2
+    max_tokens: 8192
+  planning:
+    provider: anthropic
+    model: claude-sonnet-4-5
+    temperature: 0.3
+    max_tokens: 8192
+
+# Cost-optimised profile for rapid iteration
+fast:
+  interview:
+    provider: openai
+    model: gpt-4o-mini
+    temperature: 0.4
+    max_tokens: 2048
+  research:
+    provider: openai
+    model: gpt-4o-mini
+    temperature: 0.2
+    max_tokens: 4096
+  planning:
+    provider: openai
+    model: gpt-4o-mini
+    temperature: 0.3
+    max_tokens: 4096
+
+# Local-first profile — requires Ollama running on localhost
+local:
+  interview:
+    provider: ollama
+    model: qwen2.5:72b
+    temperature: 0.4
+    max_tokens: 4096
+  research:
+    provider: ollama
+    model: qwen2.5:72b
+    temperature: 0.2
+    max_tokens: 8192
+  planning:
+    provider: ollama
+    model: qwen2.5:72b
+    temperature: 0.3
+    max_tokens: 8192
