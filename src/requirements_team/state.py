@@ -42,6 +42,7 @@ class RequirementsState(MessagesState):
     # ── Phase 1 — Interview ────────────────────────────────────────
     requirements_spec: RequirementsSpecification | None = None
     requirements_meta: DocMeta | None = None
+    next_question: str | None = None
 
     # ── Phase 2 — Research ────────────────────────────────────────
     research_report: ResearchReport | None = None
