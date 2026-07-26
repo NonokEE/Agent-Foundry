@@ -38,7 +38,7 @@
 | **Evaluation** | 품질·비용·지연 시간 평가 기준 정의 | `Queued` |
 
 ```text
-[████████████░░░░░░░░]  Phase 01 — Foundation & Contracts
+[████████████████░░░░]  Phase 01 — Foundation & Contracts
 ```
 
 ### This Sprint
@@ -48,10 +48,10 @@
 - [x] CLI 우선, API 인터페이스 확장 전략 결정
 - [x] 모델 프로필을 통한 Agent별 모델 교체 정책 결정
 - [x] Tavily 기반 외부 조사 도구 방향 결정
-- [ ] `WorkOrder` 상세 Pydantic 계약 확정
-- [ ] 공유 `RequirementsState` 설계 및 구현
-- [ ] `Interview Agent`의 질문·종료 판정 루프 구현
-- [ ] 최소 실행 가능한 CLI 파이프라인 구성
+- [x] `WorkOrder` 상세 Pydantic 계약 확정
+- [x] 공유 `RequirementsState` 설계 및 구현
+- [x] `Interview Agent`의 질문·종료 판정 루프 구현
+- [x] 최소 실행 가능한 CLI 파이프라인 구성
 
 ---
 
